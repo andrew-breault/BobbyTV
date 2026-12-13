@@ -1,18 +1,19 @@
-# BobbyTV
+# BobbyTV — Grave Digger Dynamic
 
-Independent, unofficial monster-truck-inspired themes for Clean Your TV Home on LG webOS.
+Unofficial fan theme for Clean Your TV Home on LG webOS (No-root).
 
-## Graveyard Racer
+## Version 1.0.0 — device test candidate
 
-![Draft wallpaper artwork](themes/grave-digger/assets/preview.png)
+![Wallpaper](themes/grave-digger/assets/preview.jpg)
 
-A black, green and purple Grave Digger-inspired theme for the non-root edition: six skewed app cards, green focus highlights and original illustrated artwork. The image above is the wallpaper concept, not an actual launcher screenshot.
+**Install:** In a compatible Clean Your TV Home (1.10.0 or newer with video-wallpaper-v1 and ribbon-layout-v1), open Settings → Themes → Add by ID, enter `https://github.com/andrew-breault/BobbyTV`, load, select Grave Digger - Dynamic, and apply. The public collection index points to the validated distribution.
 
-- Source: `themes/grave-digger/`
-- Recreate original artwork: `node tools/render-artwork.cjs` (Node.js 22+)
-- Build: open **Actions → Validate and build BobbyTV theme → Run workflow**. The job verifies the pinned official toolkit archive, checks artwork reproducibility, validates the theme, builds a candidate distribution and captures actual No-root preview screenshots.
-- Review the `bobbytv-theme-candidate` and `bobbytv-preview` workflow artifacts. The workflow does not publish a release or create an installation ID.
+- Silent 10-second H.264 ambient animation (4K upscale and 1080p fallback), plus static wallpaper.
+- Six angled app cards with green focus highlights and purple accents.
+- [Successful official toolkit validation and browser preview](https://github.com/andrew-breault/BobbyTV/actions/runs/49154506658)
+- [Compiled package](distributions/grave-digger/1.0.0/cytv-theme.json)
+- Source and credits: [themes/grave-digger](themes/grave-digger/)
 
-Status: development. No validated public distribution or TV installation ID yet. Physical TV compatibility is untested.
+The UHD video is upscaled from AI-generated fan art. The truck itself is a still illustration with ambient compositing. Actual TV playback has not yet been tested. This is a test candidate, not a device-certified release. No official Monster Jam, Feld Entertainment or LG affiliation; third-party marks are not licensed by this project.
 
-Unofficial fan project; not affiliated with Monster Jam, Feld Entertainment or LG. Original code and artwork are included under MIT; third-party marks are not licensed by this project. No official logos or third-party images are bundled.
+The development branch retains the source-build workflow. The original static prototype and root media uploads remain available in Git history.

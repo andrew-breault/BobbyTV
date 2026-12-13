@@ -1,11 +1,12 @@
 name: Validate and build BobbyTV theme
 on:
   push:
-    branches: [main]
+    branches: [dynamic-v1]
     paths:
-      - 'themes/**'
-      - 'tools/**'
-      - '.github/workflows/theme-build.yml'
+      - 'themes/grave-digger/assets/*.jpg'
+      - 'themes/grave-digger/assets/*.mp4'
+      - 'themes/grave-digger/theme.json'
+      - 'themes/grave-digger/theme.css'
   workflow_dispatch:
 
 permissions:
@@ -37,12 +38,11 @@ jobs:
           test -f "$toolkit/.runtime/candidate/runtime.json"
           echo "THEME_TOOLS=$toolkit" >> "$GITHUB_ENV"
           (cd "$toolkit" && npm ci --ignore-scripts)
-      - name: Verify reproducible artwork and validate theme
+      - name: Verify cinematic media and validate theme
         shell: bash
         run: |
           set -euo pipefail
-          node tools/render-artwork.cjs
-          git diff --exit-code -- themes/grave-digger/assets
+          sha256sum --check tools/dynamic-assets.sha256
           node "$THEME_TOOLS/bin/theme.cjs" validate themes/grave-digger --runtime "$THEME_TOOLS/.runtime/candidate"
       - name: Build immutable distribution candidate
         shell: bash
