@@ -5,9 +5,9 @@
     {
       "id": "github:andrew-breault/bobbytv:grave-digger",
       "title": "Grave Digger - Dynamic",
-      "themeVersion": "1.1.0",
-      "path": "distributions/grave-digger/1.1.0/cytv-theme.json",
-      "sha256": "9d6e0cbb8239f8b0617835eec0cd3f770938bab96608e71d7a9aef95b3f4b0df"
+      "themeVersion": "1.1.1",
+      "path": "distributions/grave-digger/1.1.1/cytv-theme.json",
+      "sha256": "327cf0f84e24a48ca40b96608ad4e64eb6540233682931a653354a2f71ce5ba6"
     }
   ]
 }
