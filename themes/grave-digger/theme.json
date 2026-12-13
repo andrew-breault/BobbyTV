@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "themeApiVersion": 1,
   "id": "github:andrew-breault/bobbytv:grave-digger",
-  "title": "Graveyard Racer",
-  "description": "An unofficial Grave Digger-inspired monster truck theme with original arcade-poster artwork and an acid-green focus treatment.",
+  "title": "Grave Digger - Dynamic",
+  "description": "Unofficial cinematic monster-truck theme with looping green fog, lighting and camera motion; 4K and 1080p video with static fallback.",
   "author": {
     "name": "BobbyTV",
     "url": "https://github.com/andrew-breault/BobbyTV"
@@ -19,11 +19,11 @@
     "ribbon": {
       "left": 112,
       "right": 112,
-      "bottom": 74,
-      "cardHeight": 118,
+      "bottom": 50,
+      "cardHeight": 140,
       "gap": 16,
-      "skewDeg": -5,
-      "focusLift": 18,
+      "skewDeg": -10,
+      "focusLift": 24,
       "shortcuts": "header",
       "edgeNavigation": "wrap",
       "labels": "focused-above",
@@ -34,20 +34,20 @@
   "defaults": {
     "wallpaperAssetId": "wallpaper",
     "dim": 0,
-    "accent": "#a2f74d"
+    "accent": "#91ff39"
   },
   "assets": [
     {
       "id": "wallpaper",
-      "path": "assets/wallpaper.png",
-      "mediaType": "image/png",
+      "path": "assets/wallpaper.jpg",
+      "mediaType": "image/jpeg",
       "width": 1920,
       "height": 1080
     },
     {
       "id": "preview",
-      "path": "assets/preview.png",
-      "mediaType": "image/png",
+      "path": "assets/preview.jpg",
+      "mediaType": "image/jpeg",
       "width": 960,
       "height": 540
     }
@@ -57,5 +57,17 @@
     "identifier": "MIT",
     "textPath": "LICENSE.txt",
     "creditsPath": "CREDITS.txt"
+  },
+  "wallpaperVideo": {
+    "variants": [
+      {
+        "quality": "4k",
+        "path": "assets/wallpaper-4k.mp4"
+      },
+      {
+        "quality": "1080p",
+        "path": "assets/wallpaper-1080p.mp4"
+      }
+    ]
   }
 }

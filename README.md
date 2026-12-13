@@ -1,18 +1,13 @@
-# BobbyTV
+# BobbyTV — dynamic theme candidate
 
-Independent, unofficial monster-truck-inspired themes for Clean Your TV Home on LG webOS.
+Unofficial fan theme for Clean Your TV Home on LG webOS (No-root).
 
-## Graveyard Racer
+## Grave Digger - Dynamic
 
-![Draft wallpaper artwork](themes/grave-digger/assets/preview.png)
+This branch preserves the previously validated static prototype on main while preparing a cinematic video-wallpaper candidate. It uses six angled cards, green focus outlines, purple accents, actual clock and app icons, and a silent 10-second ambient animation.
 
-A black, green and purple Grave Digger-inspired theme for the non-root edition: six skewed app cards, green focus highlights and original illustrated artwork. The image above is the wallpaper concept, not an actual launcher screenshot.
+**Staging status:** four binary assets must be uploaded into `themes/grave-digger/assets/` in one commit: `wallpaper.jpg`, `preview.jpg`, `wallpaper-4k.mp4`, and `wallpaper-1080p.mp4`. Their expected hashes are recorded in `tools/dynamic-assets.sha256`. After upload the pinned toolkit CI checks the files, validates, builds and captures a no-root preview. The earlier main prototype is independent.
 
-- Source: `themes/grave-digger/`
-- Recreate original artwork: `node tools/render-artwork.cjs` (Node.js 22+)
-- Build: open **Actions → Validate and build BobbyTV theme → Run workflow**. The job verifies the pinned official toolkit archive, checks artwork reproducibility, validates the theme, builds a candidate distribution and captures actual No-root preview screenshots.
-- Review the `bobbytv-theme-candidate` and `bobbytv-preview` workflow artifacts. The workflow does not publish a release or create an installation ID.
+The UHD video is upscaled from 1672×941 AI-generated fan art, with a 1080p video and static fallback. It is ambient compositing, not live footage or independently animated truck motion. Actual TV support and playback remain untested. No installation ID is available until validation and publication.
 
-Status: development. No validated public distribution or TV installation ID yet. Physical TV compatibility is untested.
-
-Unofficial fan project; not affiliated with Monster Jam, Feld Entertainment or LG. Original code and artwork are included under MIT; third-party marks are not licensed by this project. No official logos or third-party images are bundled.
+Not affiliated with Monster Jam, Feld Entertainment or LG. See CREDITS.txt for media provenance and trademark limitations.

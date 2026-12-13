@@ -1,5 +1,5 @@
-BobbyTV — Graveyard Racer
-Wallpaper and draft preview: original programmatically drawn artwork created for this project with AI-assisted code. No third-party images, logos, fonts or assets are bundled. See tools/render-artwork.cjs for reproducible source.
-Theme CSS and manifest: BobbyTV, AI-assisted. MIT license applies to original project materials; it does not grant rights to third-party trademarks.
-Grave Digger and Monster Jam are third-party marks; this unofficial inspired design is not endorsed by their owners.
-Preview is artwork only until a real Home screenshot is captured by the toolkit.
+BobbyTV — Grave Digger - Dynamic
+Wallpaper: original AI-generated fan illustration created for BobbyTV, depicting the Grave Digger monster truck. Source: generated image in the BobbyTV ChatGPT conversation, 1672 x 941 pixels.
+Video: 10-second silent H.264 loop, 24 fps, with layered periodic fog, softly varying purple and green illumination and subtle periodic camera motion. The truck itself is a still illustration. UHD 3840 x 2160 and FHD 1920 x 1080 are upscaled from the source illustration; they are not native-resolution footage. Static JPEG and draft preview are derived from the same illustration.
+Theme CSS, manifest and original animation compositing: BobbyTV, AI-assisted. MIT covers original project code and original contributions only, not third-party trademarks, branding or other protected material depicted. Grave Digger and Monster Jam are third-party marks; unofficial fan design, not endorsed. No official photographs or videos were used. No representation of rights to redistribute third-party branding is made.
+Preview is artwork only until a real Home screenshot is captured.

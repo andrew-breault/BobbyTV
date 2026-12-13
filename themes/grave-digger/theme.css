@@ -1,7 +1,7 @@
-/* BobbyTV — Graveyard Racer. Appearance only; trusted CYTV renderer owns geometry. */
-:root { --ink: #101018; --green: #a2f74d; --purple: #7646ad; --white: #f2f4ef; }
+/* BobbyTV — Grave Digger - Dynamic. Appearance only; trusted CYTV renderer owns geometry. */
+:root { --ink: #101018; --green: #91ff39; --purple: #9b42dc; --white: #f2f4ef; }
 .ctv-home { background-color: var(--ink); color: var(--white); }
-.ctv-ambient { background-image: linear-gradient(0deg, rgba(8,10,14,.94) 0%, rgba(8,10,14,.58) 19%, transparent 44%, transparent 100%); }
+.ctv-ambient { background-image: linear-gradient(0deg, rgba(8,10,14,.94) 0%, rgba(8,10,14,.62) 16%, transparent 34%, transparent 100%); }
 .ctv-clock { color: var(--white); font-weight: 700; text-shadow: 0 2px 6px #000000; }
 .ctv-date, .ctv-period { color: #c5d6bc; text-shadow: 0 2px 6px #000000; }
 .ctv-greeting, .ctv-hero { color: transparent; text-shadow: 0 0 0 transparent; }
@@ -10,9 +10,9 @@
 .ctv-shortcut { background-color: rgba(12,13,20,.82); color: var(--white); border-style: solid; border-width: 2px; border-color: #60417e; border-radius: 8px; }
 .ctv-shortcut.is-focused { background-color: #263d20; border-color: var(--green); color: var(--green); }
 .ctv-dock { background-color: transparent; border-style: none; }
-.ctv-card { background-color: #191a23; border-style: solid; border-width: 2px; border-color: #51376d; border-radius: 10px; }
-.ctv-card.is-focused { border-color: var(--green); box-shadow: 0 0 14px 2px #78c739; }
-.ctv-focus { border-color: var(--green); box-shadow: 0 0 14px 2px #78c739; }
+.ctv-card { background-color: rgba(14,10,23,.90); border-style: solid; border-width: 2px; border-color: #7733a5; border-radius: 10px; }
+.ctv-card.is-focused { border-color: var(--green); box-shadow: 0 0 14px 2px #72dc20; }
+.ctv-focus { border-color: var(--green); box-shadow: 0 0 14px 2px #72dc20; }
 .ctv-label { color: var(--white); font-weight: 500; text-shadow: 0 2px 6px #000000; }
 .ctv-label.is-focused { color: var(--green); font-weight: 700; }
 .ctv-library { background-color: rgba(9,10,17,.94); }
