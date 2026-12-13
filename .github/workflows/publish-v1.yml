@@ -1,0 +1,48 @@
+name: Publish Grave Digger v1.0.0 candidate
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-v1.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      DIST_COMMIT: 2229c7cd87e1cbf4b1ff8580e01a65f55675c711
+      THEME_TAG: v1.0.0
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 2229c7cd87e1cbf4b1ff8580e01a65f55675c711
+          path: theme-source
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Razdva122/clean-your-tv-lg-theme
+          ref: 31d5203b3de9b529cd8fadf2243dbdee54fe1529
+          path: theme-tools
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify public descriptor and generate installation link
+        run: |
+          node theme-tools/bin/theme.cjs release-links theme-source --repository "$GITHUB_REPOSITORY" --commit "$DIST_COMMIT" --tag "$THEME_TAG" --out theme-release
+          cat theme-release/tv-links.json
+      - name: Publish device-test prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if gh release view "$THEME_TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release already exists; refusing to overwrite."
+            exit 1
+          fi
+          node -e 'const fs=require("node:fs");const body="First validated BobbyTV dynamic theme. Browser checks passed; physical TV playback is not yet verified. 4K video is upscaled from fan artwork. Compatible Home 1.10.0+ required.";fs.writeFileSync("theme-release/current-notes.json",JSON.stringify({body}));'
+          node theme-tools/bin/theme.cjs release-notes theme-release
+          gh release create "$THEME_TAG" theme-release/tv-links.json --repo "$GITHUB_REPOSITORY" --target "$DIST_COMMIT" --title "Grave Digger - Dynamic v1.0.0 (device test)" --notes-file theme-release/notes.md --prerelease
