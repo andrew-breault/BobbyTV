@@ -1,0 +1,102 @@
+name: Build and publish BobbyTV v1.1.0
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-v1-1.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Download and verify reviewed author toolkit
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/bobby-toolkit"
+          archive="$RUNNER_TEMP/bobby-toolkit.tar.gz"
+          curl --fail --location --retry 3 --output "$archive" 'https://github.com/Razdva122/clean-your-tv-lg-theme/releases/download/toolkit-v0.2.0/clean-your-tv-lg-theme-candidate.tar.gz'
+          echo "15154acac9654f2a9dd649d37e193d9b64addf3e54d94fb1c4418d24d489a805  $archive" | sha256sum -c -
+          tar -xzf "$archive" -C "$RUNNER_TEMP/bobby-toolkit"
+          toolkit=$(find "$RUNNER_TEMP/bobby-toolkit" -type f -path '*/bin/theme.cjs' -print -quit)
+          test -n "$toolkit"
+          toolkit=$(dirname "$(dirname "$toolkit")")
+          test -f "$toolkit/.runtime/candidate/runtime.json"
+          echo "THEME_TOOLS=$toolkit" >> "$GITHUB_ENV"
+          (cd "$toolkit" && npm ci --ignore-scripts)
+      - name: Verify cinematic media and validate theme
+        shell: bash
+        run: |
+          set -euo pipefail
+          sha256sum --check tools/dynamic-assets.sha256
+          node "$THEME_TOOLS/bin/theme.cjs" validate themes/grave-digger --runtime "$THEME_TOOLS/.runtime/candidate"
+      - name: Build immutable distribution candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          node "$THEME_TOOLS/bin/theme.cjs" build themes/grave-digger --runtime "$THEME_TOOLS/.runtime/candidate" --source-repository https://github.com/andrew-breault/BobbyTV --source-commit "$(git rev-parse HEAD)" --out distributions/grave-digger/1.1.0
+          node "$THEME_TOOLS/bin/theme.cjs" collection distributions/grave-digger/1.1.0 --out . --runtime "$THEME_TOOLS/.runtime/candidate"
+      - name: Upload compiled candidate for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: bobbytv-theme-candidate
+          path: |
+            distributions/grave-digger/1.1.0/
+            cytv-themes.json
+          if-no-files-found: error
+      - name: Capture actual no-root Home preview
+        shell: bash
+        run: |
+          set -euo pipefail
+          (cd "$THEME_TOOLS" && npm exec playwright install --with-deps chromium)
+          node "$THEME_TOOLS/bin/theme.cjs" screenshots themes/grave-digger --runtime "$THEME_TOOLS/.runtime/candidate" --out screenshots/grave-digger --edition no-root
+      - name: Upload preview screenshots
+        uses: actions/upload-artifact@v4
+        with:
+          name: bobbytv-preview
+          path: screenshots/grave-digger/
+          if-no-files-found: error
+      - name: Commit validated v1.1.0 distribution without changing v1.0.0
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "$GITHUB_SHA"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- distributions/grave-digger/1.1.0 cytv-themes.json
+          git commit -m "Publish validated BobbyTV v1.1.0 distribution"
+          echo "DIST_COMMIT=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          git push origin HEAD:main
+      - uses: actions/checkout@v4
+        with:
+          repository: Razdva122/clean-your-tv-lg-theme
+          ref: 31d5203b3de9b529cd8fadf2243dbdee54fe1529
+          path: theme-tools
+          persist-credentials: false
+      - name: Generate verified installation ID and publish prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if gh release view v1.1.0 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release already exists; refusing to overwrite."
+            exit 1
+          fi
+          node theme-tools/bin/theme.cjs release-links . --repository "$GITHUB_REPOSITORY" --commit "$DIST_COMMIT" --tag v1.1.0 --out "$RUNNER_TEMP/theme-release"
+          cat "$RUNNER_TEMP/theme-release/tv-links.json"
+          node -e 'const fs=require("node:fs");const body="Neon Overdrive: larger angled streaming app tiles, glossy purple gradients, stronger green focus and bold italic live clock. Reuses the v1.0.0 animated wallpaper and fallbacks. Official toolkit validation and browser preview passed; v1.1.0 physical TV testing is pending. Compatible Home 1.10.0+ required. v1.0.0 remains available separately.";fs.writeFileSync(process.env.RUNNER_TEMP+"/theme-release/current-notes.json",JSON.stringify({body}));'
+          node theme-tools/bin/theme.cjs release-notes "$RUNNER_TEMP/theme-release"
+          gh release create v1.1.0 "$RUNNER_TEMP/theme-release/tv-links.json" --repo "$GITHUB_REPOSITORY" --target "$DIST_COMMIT" --title "Grave Digger - Dynamic v1.1.0 (Neon Overdrive)" --notes-file "$RUNNER_TEMP/theme-release/notes.md" --prerelease

@@ -1,22 +1,23 @@
-/* BobbyTV — Grave Digger - Dynamic. Appearance only; trusted CYTV renderer owns geometry. */
-:root { --ink: #101018; --green: #91ff39; --purple: #9b42dc; --white: #f2f4ef; }
+/* BobbyTV 1.1.0 — Neon Overdrive. Geometry and navigation remain trusted CYTV. */
+:root { --ink: #080910; --green: #8cff36; --purple: #b43cff; --white: #f8f8ff; }
 .ctv-home { background-color: var(--ink); color: var(--white); }
-.ctv-ambient { background-image: linear-gradient(0deg, rgba(8,10,14,.94) 0%, rgba(8,10,14,.62) 16%, transparent 34%, transparent 100%); }
-.ctv-clock { color: var(--white); font-weight: 700; text-shadow: 0 2px 6px #000000; }
-.ctv-date, .ctv-period { color: #c5d6bc; text-shadow: 0 2px 6px #000000; }
+.ctv-ambient { background-image: linear-gradient(0deg, rgba(5,5,9,.92) 0%, rgba(11,7,17,.55) 19%, transparent 38%, transparent 100%); }
+.ctv-clock { color: var(--white); font-size: 104px; font-family: sans-serif; font-weight: 700; font-style: italic; text-shadow: 0 3px 8px #000000; }
+.ctv-date { color: #eef5e8; font-size: 28px; font-weight: 600; text-shadow: 0 2px 6px #000000; }
+.ctv-period { color: var(--white); font-weight: 700; font-style: italic; text-shadow: 0 2px 6px #000000; }
 .ctv-greeting, .ctv-hero { color: transparent; text-shadow: 0 0 0 transparent; }
 .ctv-divider { background-color: var(--green); }
 .ctv-position { color: var(--green); }
-.ctv-shortcut { background-color: rgba(12,13,20,.82); color: var(--white); border-style: solid; border-width: 2px; border-color: #60417e; border-radius: 8px; }
-.ctv-shortcut.is-focused { background-color: #263d20; border-color: var(--green); color: var(--green); }
+.ctv-shortcut { background-color: #100b1b; background-image: linear-gradient(180deg, #302044 0%, #130d1d 45%, #0b0811 100%); color: var(--white); border-style: solid; border-width: 2px; border-color: #a44be9; border-radius: 10px; font-weight: 600; box-shadow: 0 0 8px 0px rgba(159,47,255,.45); }
+.ctv-shortcut.is-focused { background-image: linear-gradient(180deg, #263f19 0%, #11180d 48%, #244719 100%); border-color: var(--green); color: var(--white); box-shadow: 0 0 15px 2px rgba(117,255,30,.8); }
 .ctv-dock { background-color: transparent; border-style: none; }
-.ctv-card { background-color: rgba(14,10,23,.90); border-style: solid; border-width: 2px; border-color: #7733a5; border-radius: 10px; }
-.ctv-card.is-focused { border-color: var(--green); box-shadow: 0 0 14px 2px #72dc20; }
-.ctv-focus { border-color: var(--green); box-shadow: 0 0 14px 2px #72dc20; }
-.ctv-label { color: var(--white); font-weight: 500; text-shadow: 0 2px 6px #000000; }
-.ctv-label.is-focused { color: var(--green); font-weight: 700; }
-.ctv-library { background-color: rgba(9,10,17,.94); }
-.ctv-library-panel { background-color: #1b1925; border-color: var(--purple); border-radius: 12px; }
-.ctv-library-close, .ctv-library-row, .ctv-input-row { background-color: #272332; border-color: #51376d; border-radius: 8px; color: var(--white); }
-.ctv-library-close.is-focused, .ctv-library-row.is-focused, .ctv-input-row.is-focused { background-color: #304125; border-color: var(--green); color: var(--green); }
-.ctv-inputs { background-color: #1b1925; border-color: var(--purple); border-radius: 12px; }
+.ctv-card { background-color: #100b18; background-image: linear-gradient(150deg, #38204d 0%, #1a102a 24%, #0b0812 52%, #160c25 82%, #40206b 100%); border-style: solid; border-width: 3px; border-color: var(--purple); border-radius: 13px; box-shadow: 0 0 10px 1px rgba(166,40,255,.65); }
+.ctv-card.is-focused { background-image: linear-gradient(150deg, #293f18 0%, #172211 25%, #090d0a 55%, #143015 82%, #387b13 100%); border-color: var(--green); box-shadow: 0 0 10px 2px #8cff36, 0 0 26px 3px rgba(112,255,24,.85); }
+.ctv-focus { border-color: var(--green); box-shadow: 0 0 12px 2px #8cff36, 0 0 24px 2px rgba(112,255,24,.7); }
+.ctv-label { color: var(--white); font-weight: 600; text-shadow: 0 2px 6px #000000; }
+.ctv-label.is-focused { color: var(--white); font-weight: 700; font-style: italic; text-shadow: 0 2px 6px #000000, 0 0 8px #58c726; }
+.ctv-library { background-color: rgba(9,10,17,.96); }
+.ctv-library-panel { background-color: #151020; border-color: #9b42dc; border-radius: 12px; }
+.ctv-library-close, .ctv-library-row, .ctv-input-row { background-color: #241632; border-color: #8a39bc; border-radius: 8px; color: var(--white); }
+.ctv-library-close.is-focused, .ctv-library-row.is-focused, .ctv-input-row.is-focused { background-color: #273b16; border-color: var(--green); color: var(--white); }
+.ctv-inputs { background-color: #151020; border-color: #9b42dc; border-radius: 12px; }

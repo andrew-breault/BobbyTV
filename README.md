@@ -2,18 +2,16 @@
 
 Unofficial fan theme for Clean Your TV Home on LG webOS (No-root).
 
-## Version 1.0.0 — device test candidate
+## Neon Overdrive (v1.1.0)
 
-![Wallpaper](themes/grave-digger/assets/preview.jpg)
+Larger racing-style app cards, sharper purple and green neon treatment, and bold italic live clock. Preserves individual streaming apps, trusted remote navigation and Settings, and the v1.0.0 animation and fallbacks. The source is staged for official toolkit validation and automated candidate publication. See [Actions](https://github.com/andrew-breault/BobbyTV/actions) and [Releases](https://github.com/andrew-breault/BobbyTV/releases) for actual build and publication status.
 
-**Install:** In a compatible Clean Your TV Home (1.10.0 or newer with video-wallpaper-v1 and ribbon-layout-v1), open Settings → Themes → Add by ID, enter `https://github.com/andrew-breault/BobbyTV`, load, select Grave Digger - Dynamic, and apply. The public collection index points to the validated distribution.
+## Install
 
-- Silent 10-second H.264 ambient animation (4K upscale and 1080p fallback), plus static wallpaper.
-- Six angled app cards with green focus highlights and purple accents.
-- [Successful official toolkit validation and browser preview](https://github.com/andrew-breault/BobbyTV/actions/runs/49154506658)
-- [Compiled package](distributions/grave-digger/1.0.0/cytv-theme.json)
-- Source and credits: [themes/grave-digger](themes/grave-digger/)
+In a compatible Home 1.10.0+ (video-wallpaper-v1 and ribbon-layout-v1), open Settings → Themes → Add by ID. Enter the ID from the desired published release. The public repository URL resolves the current validated collection.
 
-The UHD video is upscaled from AI-generated fan art. The truck itself is a still illustration with ambient compositing. Actual TV playback has not yet been tested. This is a test candidate, not a device-certified release. No official Monster Jam, Feld Entertainment or LG affiliation; third-party marks are not licensed by this project.
+- [v1.0.0 fallback — ID e9620c3ed1](https://github.com/andrew-breault/BobbyTV/releases/tag/v1.0.0).
+- [Source and credits](themes/grave-digger/)
+- [Previously validated dynamic build](https://github.com/andrew-breault/BobbyTV/actions/runs/49154506658)
 
-The development branch retains the source-build workflow. The original static prototype and root media uploads remain available in Git history.
+The UHD video is upscaled from AI-generated fan art, with ambient compositing rather than independently animated truck motion. The original launcher was shown installed on a user's television; video playback mode and v1.1.0 device behavior have not been independently verified. Not affiliated with Monster Jam, Feld Entertainment or LG; third-party marks are not licensed by this project.

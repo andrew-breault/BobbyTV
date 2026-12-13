@@ -3,12 +3,12 @@
   "themeApiVersion": 1,
   "id": "github:andrew-breault/bobbytv:grave-digger",
   "title": "Grave Digger - Dynamic",
-  "description": "Unofficial cinematic monster-truck theme with looping green fog, lighting and camera motion; 4K and 1080p video with static fallback.",
+  "description": "Cinematic Grave Digger-inspired fan theme with a larger racing-style streaming app ribbon, brighter neon focus, readable italic clock and silent dynamic wallpaper.",
   "author": {
     "name": "BobbyTV",
     "url": "https://github.com/andrew-breault/BobbyTV"
   },
-  "themeVersion": "1.0.0",
+  "themeVersion": "1.1.0",
   "layout": {
     "preset": "scenic-grid",
     "columns": 6,
@@ -17,24 +17,24 @@
     "focusScale": 1.1,
     "allowColumnOverride": false,
     "ribbon": {
-      "left": 112,
-      "right": 112,
-      "bottom": 50,
-      "cardHeight": 140,
-      "gap": 16,
-      "skewDeg": -10,
-      "focusLift": 24,
+      "left": 84,
+      "right": 84,
+      "bottom": 48,
+      "cardHeight": 172,
+      "gap": 14,
+      "skewDeg": -13,
+      "focusLift": 28,
       "shortcuts": "header",
       "edgeNavigation": "wrap",
       "labels": "focused-above",
       "showClock": true,
-      "iconScale": 0.8
+      "iconScale": 0.92
     }
   },
   "defaults": {
     "wallpaperAssetId": "wallpaper",
     "dim": 0,
-    "accent": "#91ff39"
+    "accent": "#8cff36"
   },
   "assets": [
     {
