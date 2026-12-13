@@ -1,0 +1,22 @@
+/* BobbyTV — Graveyard Racer. Appearance only; trusted CYTV renderer owns geometry. */
+:root { --ink: #101018; --green: #a2f74d; --purple: #7646ad; --white: #f2f4ef; }
+.ctv-home { background-color: var(--ink); color: var(--white); }
+.ctv-ambient { background-image: linear-gradient(0deg, rgba(8,10,14,.94) 0%, rgba(8,10,14,.58) 19%, transparent 44%, transparent 100%); }
+.ctv-clock { color: var(--white); font-weight: 700; text-shadow: 0 2px 6px #000000; }
+.ctv-date, .ctv-period { color: #c5d6bc; text-shadow: 0 2px 6px #000000; }
+.ctv-greeting, .ctv-hero { color: transparent; text-shadow: 0 0 0 transparent; }
+.ctv-divider { background-color: var(--green); }
+.ctv-position { color: var(--green); }
+.ctv-shortcut { background-color: rgba(12,13,20,.82); color: var(--white); border-style: solid; border-width: 2px; border-color: #60417e; border-radius: 8px; }
+.ctv-shortcut.is-focused { background-color: #263d20; border-color: var(--green); color: var(--green); }
+.ctv-dock { background-color: transparent; border-style: none; }
+.ctv-card { background-color: #191a23; border-style: solid; border-width: 2px; border-color: #51376d; border-radius: 10px; }
+.ctv-card.is-focused { border-color: var(--green); box-shadow: 0 0 14px 2px #78c739; }
+.ctv-focus { border-color: var(--green); box-shadow: 0 0 14px 2px #78c739; }
+.ctv-label { color: var(--white); font-weight: 500; text-shadow: 0 2px 6px #000000; }
+.ctv-label.is-focused { color: var(--green); font-weight: 700; }
+.ctv-library { background-color: rgba(9,10,17,.94); }
+.ctv-library-panel { background-color: #1b1925; border-color: var(--purple); border-radius: 12px; }
+.ctv-library-close, .ctv-library-row, .ctv-input-row { background-color: #272332; border-color: #51376d; border-radius: 8px; color: var(--white); }
+.ctv-library-close.is-focused, .ctv-library-row.is-focused, .ctv-input-row.is-focused { background-color: #304125; border-color: var(--green); color: var(--green); }
+.ctv-inputs { background-color: #1b1925; border-color: var(--purple); border-radius: 12px; }

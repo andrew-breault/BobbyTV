@@ -1,0 +1,5 @@
+BobbyTV — Graveyard Racer
+Wallpaper and draft preview: original programmatically drawn artwork created for this project with AI-assisted code. No third-party images, logos, fonts or assets are bundled. See tools/render-artwork.cjs for reproducible source.
+Theme CSS and manifest: BobbyTV, AI-assisted. MIT license applies to original project materials; it does not grant rights to third-party trademarks.
+Grave Digger and Monster Jam are third-party marks; this unofficial inspired design is not endorsed by their owners.
+Preview is artwork only until a real Home screenshot is captured by the toolkit.

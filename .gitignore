@@ -1,0 +1,7 @@
+.runtime/
+node_modules/
+.env
+*.pem
+*.key
+.lgtv-key.json*
+private-tv/
