@@ -3,12 +3,12 @@
   "themeApiVersion": 1,
   "id": "github:andrew-breault/bobbytv:grave-digger",
   "title": "Grave Digger - Dynamic",
-  "description": "Cinematic Grave Digger-inspired fan theme with a larger racing-style streaming app ribbon, brighter neon focus, readable italic clock and silent dynamic wallpaper.",
+  "description": "Cinematic Grave Digger-inspired fan theme with a wider, more evenly spaced racing-style streaming app ribbon, bright neon focus, italic clock and silent dynamic wallpaper.",
   "author": {
     "name": "BobbyTV",
     "url": "https://github.com/andrew-breault/BobbyTV"
   },
-  "themeVersion": "1.1.0",
+  "themeVersion": "1.1.1",
   "layout": {
     "preset": "scenic-grid",
     "columns": 6,
@@ -17,13 +17,13 @@
     "focusScale": 1.1,
     "allowColumnOverride": false,
     "ribbon": {
-      "left": 84,
-      "right": 84,
+      "left": 64,
+      "right": 64,
       "bottom": 48,
       "cardHeight": 172,
-      "gap": 14,
-      "skewDeg": -13,
-      "focusLift": 28,
+      "gap": 10,
+      "skewDeg": -6,
+      "focusLift": 20,
       "shortcuts": "header",
       "edgeNavigation": "wrap",
       "labels": "focused-above",
