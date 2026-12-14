@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/publish-v1-2.yml'
+      - 'tools/render-smooth-wallpaper.py'
   workflow_dispatch:
 
 permissions:
