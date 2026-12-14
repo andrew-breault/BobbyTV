@@ -3,12 +3,12 @@
   "themeApiVersion": 1,
   "id": "github:andrew-breault/bobbytv:grave-digger",
   "title": "Grave Digger - Dynamic",
-  "description": "Cinematic Grave Digger-inspired fan theme with a wider, more evenly spaced racing-style streaming app ribbon, bright neon focus, italic clock and silent dynamic wallpaper.",
+  "description": "Fixed-camera Grave Digger fan theme with a new low-motion 1080p H.264 wallpaper, static fallback and the improved racing app ribbon.",
   "author": {
     "name": "BobbyTV",
     "url": "https://github.com/andrew-breault/BobbyTV"
   },
-  "themeVersion": "1.1.1",
+  "themeVersion": "1.2.0",
   "layout": {
     "preset": "scenic-grid",
     "columns": 6,
@@ -39,14 +39,14 @@
   "assets": [
     {
       "id": "wallpaper",
-      "path": "assets/wallpaper.jpg",
+      "path": "assets/wallpaper-smooth.jpg",
       "mediaType": "image/jpeg",
       "width": 1920,
       "height": 1080
     },
     {
       "id": "preview",
-      "path": "assets/preview.jpg",
+      "path": "assets/preview-smooth.jpg",
       "mediaType": "image/jpeg",
       "width": 960,
       "height": 540
@@ -61,12 +61,8 @@
   "wallpaperVideo": {
     "variants": [
       {
-        "quality": "4k",
-        "path": "assets/wallpaper-4k.mp4"
-      },
-      {
         "quality": "1080p",
-        "path": "assets/wallpaper-1080p.mp4"
+        "path": "assets/wallpaper-smooth-1080p.mp4"
       }
     ]
   }

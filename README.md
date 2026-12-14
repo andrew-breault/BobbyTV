@@ -2,16 +2,16 @@
 
 Unofficial fan theme for Clean Your TV Home on LG webOS (No-root).
 
-## Neon Overdrive (v1.1.0)
+## v1.2.0 — Smooth Edition
 
-Larger racing-style app cards, sharper purple and green neon treatment, and bold italic live clock. Preserves individual streaming apps, trusted remote navigation and Settings, and the v1.0.0 animation and fallbacks. The source is staged for official toolkit validation and automated candidate publication. See [Actions](https://github.com/andrew-breault/BobbyTV/actions) and [Releases](https://github.com/andrew-breault/BobbyTV/releases) for actual build and publication status.
+Rebuilds the video from the still artwork with a fixed camera, steady lights, gentle localized fog, 1080p 30 fps H.264 and no 4K video variant. The revised v1.1.1 ribbon and real app shortcuts remain unchanged. The build checks decoded video properties and loop-seam luma difference; a physical LG TV test is still required.
 
-## Install
+Install a published release through Settings → Themes → Add by ID. Choose Theme and Auto or 1080p under Settings → Wallpapers; Image provides a static fallback. If the native loop still flickers, the issue may be in the webOS player rather than the file.
 
-In a compatible Home 1.10.0+ (video-wallpaper-v1 and ribbon-layout-v1), open Settings → Themes → Add by ID. Enter the ID from the desired published release. The public repository URL resolves the current validated collection.
-
-- [v1.0.0 fallback — ID e9620c3ed1](https://github.com/andrew-breault/BobbyTV/releases/tag/v1.0.0).
+- [Releases](https://github.com/andrew-breault/BobbyTV/releases)
+- [Builds](https://github.com/andrew-breault/BobbyTV/actions)
+- [v1.1.1 fallback — fff0d83c42](https://github.com/andrew-breault/BobbyTV/releases/tag/v1.1.1)
+- [New render script](tools/render-smooth-wallpaper.py)
 - [Source and credits](themes/grave-digger/)
-- [Previously validated dynamic build](https://github.com/andrew-breault/BobbyTV/actions/runs/49154506658)
 
-The UHD video is upscaled from AI-generated fan art, with ambient compositing rather than independently animated truck motion. The original launcher was shown installed on a user's television; video playback mode and v1.1.0 device behavior have not been independently verified. Not affiliated with Monster Jam, Feld Entertainment or LG; third-party marks are not licensed by this project.
+Requires compatible CYTV Home 1.10.0+ with ribbon and video wallpaper support. Unofficial fan project; not affiliated with Monster Jam, Feld Entertainment or LG. Third-party marks are not licensed by this project.
