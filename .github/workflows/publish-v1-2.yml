@@ -51,6 +51,16 @@ jobs:
           set -euo pipefail
           sha256sum --check tools/smooth-assets.sha256
           node "$THEME_TOOLS/bin/theme.cjs" validate themes/grave-digger --runtime "$THEME_TOOLS/.runtime/candidate"
+      - name: Commit generated source media before toolkit packaging
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          test "$(git rev-parse origin/main)" = "$GITHUB_SHA"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- themes/grave-digger/assets/wallpaper-smooth.jpg themes/grave-digger/assets/preview-smooth.jpg themes/grave-digger/assets/wallpaper-smooth-1080p.mp4 tools/smooth-assets.sha256 tools/smooth-wallpaper-report.json
+          git commit -m "Record validated smooth wallpaper source assets"
       - name: Build immutable distribution candidate
         shell: bash
         run: |
