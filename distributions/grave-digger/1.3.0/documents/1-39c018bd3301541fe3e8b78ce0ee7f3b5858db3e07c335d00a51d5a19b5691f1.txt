@@ -1,0 +1,9 @@
+BobbyTV — Grave Digger - Dynamic
+Wallpaper: original AI-generated fan illustration created for BobbyTV, depicting the Grave Digger monster truck. Source: generated image in the BobbyTV ChatGPT conversation, 1672 x 941 pixels.
+Video: 10-second silent H.264 loop, 24 fps, with layered periodic fog, softly varying purple and green illumination and subtle periodic camera motion. The truck itself is a still illustration. UHD 3840 x 2160 and FHD 1920 x 1080 are upscaled from the source illustration; they are not native-resolution footage. Static JPEG and draft preview are derived from the same illustration.
+Theme CSS, manifest and original animation compositing: BobbyTV, AI-assisted. MIT covers original project code and original contributions only, not third-party trademarks, branding or other protected material depicted. Grave Digger and Monster Jam are third-party marks; unofficial fan design, not endorsed. No official photographs or videos were used. No representation of rights to redistribute third-party branding is made.
+Preview is artwork only until a real Home screenshot is captured.
+
+Version 1.2.0: the new video is independently rendered from the existing 1920x1080 static JPEG, not transcoded from the old animation. Fixed artwork, periodic localized fog, steady lighting, 30 fps, 12 seconds, 1080p only. Matching poster and preview derived from the first frame. See tools/render-smooth-wallpaper.py and tools/smooth-wallpaper-report.json after build. No claim of native 4K or gapless hardware playback.
+
+Version 1.3.0, Bobby Does Trucks. Built from the existing BobbyTV still with procedural rain, reflections, fog and lighting. The CYTV package uses silent video and native launcher feedback. No third-party sound recordings are included.

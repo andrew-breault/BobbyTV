@@ -4,10 +4,10 @@
   "themes": [
     {
       "id": "github:andrew-breault/bobbytv:grave-digger",
-      "title": "Grave Digger - Dynamic",
-      "themeVersion": "1.2.0",
-      "path": "distributions/grave-digger/1.2.0/cytv-theme.json",
-      "sha256": "e4073d6c03ba11597eb4c9843bf81120287ee1a1ca35627ba1b1ac3ce41ad7df"
+      "title": "Bobby Does Trucks",
+      "themeVersion": "1.3.0",
+      "path": "distributions/grave-digger/1.3.0/cytv-theme.json",
+      "sha256": "6abbb055cd6b5f4ce7762b15b9834a27b15ef9daf42f3b32fa1fb4abacd1223f"
     }
   ]
 }
