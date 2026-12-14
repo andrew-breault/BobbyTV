@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "themeApiVersion": 1,
   "id": "github:andrew-breault/bobbytv:grave-digger",
-  "title": "Grave Digger - Dynamic",
-  "description": "Fixed-camera Grave Digger fan theme with a new low-motion 1080p H.264 wallpaper, static fallback and the improved racing app ribbon.",
+  "title": "Bobby Does Trucks",
+  "description": "A midnight monster truck storm with rolling green fog, rain, headlight glow, lightning and a six-app racing ribbon.",
   "author": {
     "name": "BobbyTV",
     "url": "https://github.com/andrew-breault/BobbyTV"
   },
-  "themeVersion": "1.2.0",
+  "themeVersion": "1.3.0",
   "layout": {
     "preset": "scenic-grid",
     "columns": 6,
@@ -19,11 +19,11 @@
     "ribbon": {
       "left": 64,
       "right": 64,
-      "bottom": 48,
-      "cardHeight": 172,
-      "gap": 10,
-      "skewDeg": -6,
-      "focusLift": 20,
+      "bottom": 70,
+      "cardHeight": 152,
+      "gap": 18,
+      "skewDeg": -5,
+      "focusLift": 12,
       "shortcuts": "header",
       "edgeNavigation": "wrap",
       "labels": "focused-above",
@@ -39,14 +39,14 @@
   "assets": [
     {
       "id": "wallpaper",
-      "path": "assets/wallpaper-smooth.jpg",
+      "path": "assets/trucks.jpg",
       "mediaType": "image/jpeg",
       "width": 1920,
       "height": 1080
     },
     {
       "id": "preview",
-      "path": "assets/preview-smooth.jpg",
+      "path": "assets/trucks-preview.jpg",
       "mediaType": "image/jpeg",
       "width": 960,
       "height": 540
@@ -62,7 +62,7 @@
     "variants": [
       {
         "quality": "1080p",
-        "path": "assets/wallpaper-smooth-1080p.mp4"
+        "path": "assets/trucks.mp4"
       }
     ]
   }
