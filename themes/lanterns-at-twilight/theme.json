@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "themeApiVersion": 1,
+  "id": "github:andrew-breault/bobbytv:lanterns-at-twilight",
+  "title": "Lanterns at Twilight",
+  "description": "Floating lanterns above a lakeside palace, with a centered row of eight apps, gold focus and support for CYTV weather.",
+  "author": {
+    "name": "BobbyTV",
+    "url": "https://github.com/andrew-breault/BobbyTV"
+  },
+  "themeVersion": "1.4.0",
+  "layout": {
+    "preset": "scenic-grid",
+    "columns": 8,
+    "spacingScale": 1,
+    "textScale": 1,
+    "focusScale": 1.1,
+    "allowColumnOverride": false
+  },
+  "defaults": {
+    "wallpaperAssetId": "wallpaper",
+    "dim": 0,
+    "accent": "#ffdb9c"
+  },
+  "assets": [
+    {
+      "id": "wallpaper",
+      "path": "assets/wallpaper.jpg",
+      "mediaType": "image/jpeg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "preview",
+      "path": "assets/preview.jpg",
+      "mediaType": "image/jpeg",
+      "width": 960,
+      "height": 540
+    }
+  ],
+  "previewAssetId": "preview",
+  "license": {
+    "identifier": "MIT",
+    "textPath": "LICENSE.txt",
+    "creditsPath": "CREDITS.txt"
+  },
+  "wallpaperVideo": {
+    "variants": [
+      {
+        "quality": "1080p",
+        "path": "assets/lanterns.mp4"
+      }
+    ]
+  }
+}

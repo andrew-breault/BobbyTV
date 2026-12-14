@@ -1,0 +1,18 @@
+:root { --ink: #181133; --gold: #ffdb9c; --pearl: #fff6eb; --lilac: #b994dc; }
+.ctv-home { background-color: var(--ink); color: var(--pearl); }
+.ctv-clock { color: var(--pearl); font-size: 92px; font-family: serif; font-weight: 400; text-shadow: 0 2px 3px #130821, 0 0 7px #190b31, 0 0 14px #170828; }
+.ctv-date, .ctv-period { color: var(--pearl); font-weight: 600; text-shadow: 0 2px 8px #1b1139; }
+.ctv-greeting, .ctv-hero { color: transparent; text-shadow: 0 0 0 transparent; }
+.ctv-divider { background-color: var(--gold); }
+.ctv-position { color: var(--gold); }
+.ctv-shortcut { background-color: rgba(30,16,63,.88); border-color: #c09ad9; border-width: 2px; border-style: solid; border-radius: 30px; color: var(--pearl); }
+.ctv-dock { background-color: transparent; border-style: none; }
+.ctv-card { background-color: var(--ink); background-image: linear-gradient(145deg, #473365 0%, #271b4a 48%, #1d183e 80%, #423063 100%); border-color: var(--lilac); border-width: 2px; border-style: solid; border-radius: 24px; box-shadow: 0 5px 13px 1px rgba(15,6,39,.66); }
+.ctv-card.is-focused, .ctv-shortcut.is-focused { background-image: linear-gradient(145deg, #944d73 0%, #4c295c 48%, #452754 80%, #865071 100%); border-color: var(--gold); box-shadow: 0 0 0 3px #ffdb9c, 0 0 8px 2px #ffe4b5, 0 0 26px 4px rgba(255,160,93,.56); }
+.ctv-focus { border-color: var(--gold); box-shadow: 0 0 12px 2px #ffdb9c; }
+.ctv-label { color: var(--pearl); text-shadow: 0 2px 6px #140a2d; }
+.ctv-label.is-focused { color: var(--pearl); font-weight: 700; text-shadow: 0 2px 6px #160723, 0 0 12px #6f3459; }
+.ctv-library { background-color: rgba(18,10,40,.97); }
+.ctv-library-panel, .ctv-inputs { background-color: var(--ink); border-color: var(--lilac); border-radius: 22px; }
+.ctv-library-close, .ctv-library-row, .ctv-input-row { background-color: #35214f; border-color: #9876bb; border-radius: 14px; color: var(--pearl); }
+.ctv-library-close.is-focused, .ctv-library-row.is-focused, .ctv-input-row.is-focused { background-color: #774360; border-color: var(--gold); color: var(--pearl); }
