@@ -8,6 +8,13 @@
       "themeVersion": "1.3.0",
       "path": "distributions/grave-digger/1.3.0/cytv-theme.json",
       "sha256": "6abbb055cd6b5f4ce7762b15b9834a27b15ef9daf42f3b32fa1fb4abacd1223f"
+    },
+    {
+      "id": "github:andrew-breault/bobbytv:lanterns-at-twilight",
+      "title": "Lanterns at Twilight",
+      "themeVersion": "1.4.0",
+      "path": "distributions/lanterns-at-twilight/1.4.0/cytv-theme.json",
+      "sha256": "19d5960e61260b9ea65ada87b8ff2ef855839d8c87f99e44f1b734d6488034bc"
     }
   ]
 }
