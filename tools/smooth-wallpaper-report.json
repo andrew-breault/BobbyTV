@@ -1,0 +1,21 @@
+{
+  "source_sha256": "a7c53c489959da4dd03c518bea15af02c75f0216af545b24355a7744c6661a8c",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "duration": 12,
+  "frames": 360,
+  "codec": "h264",
+  "profile": "High",
+  "level": 41,
+  "b_frames": 0,
+  "bytes": 924235,
+  "mean_adjacent_luma_difference": 0.001972858420165755,
+  "max_adjacent_luma_difference": 0.004182098765432099,
+  "loop_seam_luma_difference": 0.030740740740740742,
+  "video_sha256": "30f57ddf3f18081541702c73a7e721a7f067dc52ca9d04d787bb3d45fceef2ec",
+  "quantizer": 17,
+  "gop_frames": 360
+}
